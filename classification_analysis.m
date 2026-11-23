@@ -12,7 +12,6 @@ load('channels_excluded.mat');
 load('Variable_list.mat');
 load('channel_names.mat');
 
-
 %% Loop through all channels to retrieve trainrows and testrows
 for channel = 1:length(channels)
     channel_ID = find(channel_list == channels(channel));
@@ -137,8 +136,8 @@ end
 
 %% Visualize the feature values of feature column Y (best-performing) at channel X for each case
 
-channel_of_interest = 21; % change to channel of interest
-featurecolumn_of_interest = 2726; % change to feature column of interest
+channel_of_interest = 6; % change to channel of interest
+featurecolumn_of_interest = 4303; % change to feature column of interest
 
 onechannel_idx = find(channel_list == channel_of_interest); 
 
@@ -153,11 +152,11 @@ scatter(1:27,onechannel_featurevalues_df','DisplayName','Dreamful Condition','Ma
 hold on
 scatter(28:54,onechannel_featurevalues_dl','DisplayName','Dreamless Condition','MarkerFaceColor','flat');
 yline(threshold_matrix(channel_of_interest,featurecolumn_of_interest),'r','DisplayName',"Classification Threshold"); % change threshold matrix (rows,cols) as well
-title("Values for the Best-performing Feature at Channel Cz");
+title("Values for the Best-performing Feature at Channel F4");
 xlabel("Cases","FontWeight","bold");
 ylabel("Feature Value","FontWeight","bold");
-legend("Dreamful Condition","Dreamless Condition","Classification Threshold");
-set(gca,'FontSize',12);
+legend("Dreamful Condition","Dreamless Condition","Trained Classifier");
+set(gca,'FontSize',12,FontWeight="bold");
 
 %% Post-hoc analysis on spectral-power related features 
  
