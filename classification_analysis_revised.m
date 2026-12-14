@@ -156,6 +156,9 @@ for s = 1:size(chan_feat_accuracies,1)
 end
 
 
+%% ---STOP HERE if no additional inspection of specific channel x electrodes is wanted. The script hereafter is miscellaneous--- %%
+
+
 %% Visualize the feature values of feature column Y (best-performing) at channel X for each case
 
 channel_of_interest = 21; % change to channel of interest
@@ -234,7 +237,7 @@ for ch = 1:19
 end
 
 
-%% Let me try something
+%% Additional inspection after removing SP outliers
 
 SP_feature_outliers = [53,76,175,179,292,296];
 
