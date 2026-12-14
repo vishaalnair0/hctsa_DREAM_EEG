@@ -147,7 +147,7 @@ for k = 1:size(chan_feat_accuracies,1)
     data = chan_feat_accuracies(k,:);
     subplot(5,4,k)
     
-    % AMENDED 5: center both distributions on attainable accuracies.
+    % AMENDED: center both distributions on attainable accuracies.
     nbins = (-0.5:1:nTrials+0.5) * (100/nTrials);
     [N_norm,edges] = histcounts(data,nbins);
     plot((0:nTrials)*(100/nTrials),N_norm,'b')
