@@ -89,7 +89,7 @@ mConsistency_allf_allchan = vertcat(mConsistency_allf_allchan{:}); % actual cons
 
 %% Load random null distribution - permutation
 
-load("randperm_nulldistribution.mat"); % generated using permutation_based_nulldistribution script - 6000 permutations 
+load("randperm_nulldistribution.mat"); % generated using permutation_based_nulldistribution script - 100000 permutations 
 
 %% Remove channels not included in the report
 
